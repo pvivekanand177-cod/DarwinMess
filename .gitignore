@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+.env
+p5_mess_records.csv
+p5_users.csv
