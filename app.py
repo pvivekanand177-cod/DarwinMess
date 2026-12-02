@@ -468,6 +468,7 @@ st.markdown(
     <div class="main-banner">
         <h1>🍽️ {APP_NAME} — {APP_SUBTITLE}</h1>
         <p>🌱 Veg &nbsp;|&nbsp; 🥚 Egg &nbsp;|&nbsp; 🐟 Fish &nbsp;|&nbsp; 🍗 Chicken &nbsp;|&nbsp; 🏖️ 1-Tap Holiday &nbsp;|&nbsp; 📱 Admin OTP &nbsp;|&nbsp; 👨‍👩‍👦 Parent Share</p>
+                <p style="margin-top:8px; font-weight:600; opacity:0.98;">Created by Vivekanand Pandey • IT Branch</p>
     </div>
     """,
     unsafe_allow_html=True,
